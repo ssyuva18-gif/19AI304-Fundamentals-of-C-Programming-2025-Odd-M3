@@ -27,8 +27,41 @@ To formulate a C program to convert a decimal number into its binary equivalent 
   Display the binary digits in reverse order (from i-1 down to 0).
 ### Step 8: 
    Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int num, rem, binary[32];
+    int i = 0, k;
+
+    // Input decimal number from the user
+    printf("Enter a decimal number: ");
+    scanf("%d", &num);
+
+    // Handle the case when the input is 0
+    if (num == 0) {
+        printf("Binary equivalent: 0\n");
+        return 0;
+    }
+
+    // Store remainders in the array while num > 0
+    while (num > 0) {
+        rem = num % 2;
+        binary[i] = rem;
+        i++;
+        num = num / 2;
+    }
+
+    // Display the binary digits in reverse order
+    printf("Binary equivalent: ");
+    for (k = i - 1; k >= 0; k--) {
+        printf("%d", binary[k]);
+    }
+    printf("\n");
+
+    return 0;
+}
+# Output:<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/929e67c9-3e07-437d-8f11-190d2488768a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -66,8 +99,41 @@ Thus, the program was implemented and executed successfully, and the required ou
 - Print the saddle point value and its position.
 ### Step 9: 
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int num, rem, binary[32];
+    int i = 0, k;
+
+    // Input decimal number from the user
+    printf("Enter a decimal number: ");
+    scanf("%d", &num);
+
+    // Handle the case when the input is 0
+    if (num == 0) {
+        printf("Binary equivalent: 0\n");
+        return 0;
+    }
+
+    // Store remainders in the array while num > 0
+    while (num > 0) {
+        rem = num % 2;
+        binary[i] = rem;
+        i++;
+        num = num / 2;
+    }
+
+    // Display the binary digits in reverse order
+    printf("Binary equivalent: ");
+    for (k = i - 1; k >= 0; k--) {
+        printf("%d", binary[k]);
+    }
+    printf("\n");
+
+    return 0;
+}
+# Output:<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/68a1d608-4753-473e-9b04-402818e809cb" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -100,8 +166,41 @@ Thus, the program was implemented and executed successfully, and the required ou
   Print the reversed string.
 ### Step 10: 
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int num, rem, binary[32];
+    int i = 0, k;
+
+    // Input decimal number from the user
+    printf("Enter a decimal number: ");
+    scanf("%d", &num);
+
+    // Handle the case when the input is 0
+    if (num == 0) {
+        printf("Binary equivalent: 0\n");
+        return 0;
+    }
+
+    // Store remainders in the array while num > 0
+    while (num > 0) {
+        rem = num % 2;
+        binary[i] = rem;
+        i++;
+        num = num / 2;
+    }
+
+    // Display the binary digits in reverse order
+    printf("Binary equivalent: ");
+    for (k = i - 1; k >= 0; k--) {
+        printf("%d", binary[k]);
+    }
+    printf("\n");
+
+    return 0;
+}
+# Output:<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/b2a5927e-2ba4-4345-a21f-5259509be737" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -134,8 +233,41 @@ Thus, the program was implemented and executed successfully, and the required ou
   Repeat Step 6 for all characters.
 ### Step 8:
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int num, rem, binary[32];
+    int i = 0, k;
+
+    // Input decimal number from the user
+    printf("Enter a decimal number: ");
+    scanf("%d", &num);
+
+    // Handle the case when the input is 0
+    if (num == 0) {
+        printf("Binary equivalent: 0\n");
+        return 0;
+    }
+
+    // Store remainders in the array while num > 0
+    while (num > 0) {
+        rem = num % 2;
+        binary[i] = rem;
+        i++;
+        num = num / 2;
+    }
+
+    // Display the binary digits in reverse order
+    printf("Binary equivalent: ");
+    for (k = i - 1; k >= 0; k--) {
+        printf("%d", binary[k]);
+    }
+    printf("\n");
+
+    return 0;
+}
+# Output:<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/5cafb738-3fa4-4cc6-ab0a-58bda634c048" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -168,8 +300,41 @@ Thus, the program was implemented and executed successfully, and the required ou
   Print all words that are not marked as duplicates.
 ### Step 8: 
   Stop
-# Program:
-# Output:
+# Program:#include <stdio.h>
+
+int main() {
+    int num, rem, binary[32];
+    int i = 0, k;
+
+    // Input decimal number from the user
+    printf("Enter a decimal number: ");
+    scanf("%d", &num);
+
+    // Handle the case when the input is 0
+    if (num == 0) {
+        printf("Binary equivalent: 0\n");
+        return 0;
+    }
+
+    // Store remainders in the array while num > 0
+    while (num > 0) {
+        rem = num % 2;
+        binary[i] = rem;
+        i++;
+        num = num / 2;
+    }
+
+    // Display the binary digits in reverse order
+    printf("Binary equivalent: ");
+    for (k = i - 1; k >= 0; k--) {
+        printf("%d", binary[k]);
+    }
+    printf("\n");
+
+    return 0;
+}
+# Output:<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c1f3ec32-8b12-4b95-9670-deb96f841ae8" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
